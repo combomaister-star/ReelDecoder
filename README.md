@@ -1,0 +1,2 @@
+# ReelDecoder
+Decode any reel
